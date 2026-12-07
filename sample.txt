@@ -1,0 +1,4 @@
+panels 8
+left 4
+right 2
+left 1

@@ -1,0 +1,5 @@
+{
+  "sample": "sample.txt",
+  "invalid": "invalid.txt",
+  "expected": "Starting panels: 8\nFold left 4 -> 4 columns\nFold right 2 -> 2 columns\nFold left 1 -> 1 columns\nFinal stack (top to bottom)\nColumn 1: 5- 4+ 1- 8+ 7- 2+ 3- 6+\n"
+}

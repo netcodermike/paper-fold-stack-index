@@ -1,0 +1,2 @@
+panels 3
+left 2
